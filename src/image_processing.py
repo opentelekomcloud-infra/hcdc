@@ -47,7 +47,7 @@ def encode_image_to_base64(image_path):
             base64_string = base64_encoded_data.decode("utf-8")
         return base64_string
     except Exception as e:
-        logging.error(f"Failed to analyze image {image_path}: {e}")
+        logging.error(f"Failed to analyze images {image_path}: {e}")
         return "Error"
 
 
